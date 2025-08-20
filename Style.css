@@ -1,0 +1,55 @@
+body{
+/* padding-top:180px; */
+}
+.nav-link:hover{
+ color: green;
+}
+.dropdown-item:hover{
+background-color: #c7c5c5;
+}
+.content h2{
+text-align: center;
+}
+.card{
+    border: none !important;
+}
+.btn-success{
+    background-color: #5edd5e;
+}
+.button1{
+    background-color: #6bc449;
+    width: 20%;
+    margin-bottom: 20px;
+    height: 36px;
+}
+.footer-hero{
+    background-color: #000;
+    
+}
+.color1{
+    color: #6bc449;
+}
+.bg-image {
+    background-image: url('img/banner-new.jpg');
+    background-repeat: no-repeat; 
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh; 
+    width: 100%;
+}
+
+.mobile1{
+    height: 390px;
+}
+.mobile2{
+    position: relative;
+    right: 150px;
+    height: 400px;
+    z-index: -1;
+}
+.bgc{
+    background-color: #5edd5e;
+}
+.bg{
+    color: #5edd5e;
+}
